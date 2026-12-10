@@ -1,6 +1,8 @@
-# Controle de Entregas — Java
+# Controle de entregas — Java
 
 Sistema simples em Java para a rotina de operações e logística: cadastrar entregas, atualizar o status e gerar um resumo do dia.
+
+Fiz este projeto para praticar Java com um problema do meu dia a dia no trabalho, onde acompanho entregas.
 
 ## O que o projeto mostra
 
@@ -11,6 +13,8 @@ Sistema simples em Java para a rotina de operações e logística: cadastrar ent
 - Resumo com contagem por status (pendente, em rota, entregue)
 
 ## Como rodar
+
+Precisa do Java instalado.
 
 ```bash
 javac src/Main.java -d out
@@ -29,6 +33,10 @@ java -cp out Main
 - Salvar as entregas em arquivo
 - Adicionar busca por código ou cidade
 - Criar versão com interface web ou banco de dados
+
+## O que eu aprendi
+
+Estou aprendendo Java. Aqui pratiquei classes, listas, enum e leitura de dados no terminal, e como organizar um programa pequeno em métodos.
 
 ---
 
